@@ -1,24 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <script type="text/javascript">
-    // Este script redireciona antes mesmo de o resto da página carregar
-    window.location.href = "https://portf-lio-vin-cius-caetano-178990734122.us-east1.run.app";
-  </script>
-  
-  <!-- Fallback (Caso o JS esteja desativado, o meta tag ainda funciona) -->
-  <meta http-equiv="refresh" content="0; url=https://portf-lio-vin-cius-caetano-178990734122.us-east1.run.app">
-  
-  <title>Vinícius Caetano | Gestor de Projetos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Vinícius Caetano</title>
 
   <style>
-    /* Isso garante que, se houver um milissegundo de atraso, o usuário veja 
-       apenas uma tela escura que combina com o site de IA, em vez de um "flash" branco */
-    body { background-color: #000000; margin: 0; padding: 0; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #080808;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
   </style>
 </head>
+
 <body>
-  <!-- Deixe o corpo totalmente vazio para não mostrar nada durante a transição -->
+  <iframe
+    src="https://portf-lio-vin-cius-caetano-178990734122.us-east1.run.app/"
+    title="Portfólio Vinícius Caetano">
+  </iframe>
 </body>
 </html>
